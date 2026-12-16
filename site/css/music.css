@@ -28,12 +28,54 @@
 	}
 }
 
-.profile-card {
+.profile-card, .song-card {
 	display: flex;
 	flex-direction: row;
 	gap: 8px;
 }
 
-.profile-card > div > p {
+.profile-card > div > p, .external-works * {
 	margin: 0;
+}
+
+.external-works {
+	display: grid;
+	grid-template-columns: repeat(1, 1fr);
+	grid-template-rows: auto;
+	gap: 16px;
+}
+
+.external-works > div {
+	background: #ffffff20;
+	border-radius: 4px;
+	border: 1px solid #ffffff20;
+	padding: 8px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px
+}
+
+.song-card {
+	/*border-radius: 4px;*/
+	border: 1px solid #ffffff20;	
+	text-decoration: none; 
+	gap: 12px;
+}
+
+.song-card > img {
+	border-top-right-radius: 8px;
+	border-bottom-right-radius: 8px;
+
+}
+
+.song-card > div {
+	margin-top: 8px;
+}
+
+.song-card > div > p {
+	margin: 2;
+}
+
+.song-card > div > p:first-child {
+	font-weight: 600;
 }
