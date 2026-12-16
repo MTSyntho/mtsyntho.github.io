@@ -5,8 +5,18 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://mtsyntho.github.io/glunzunk-engine</loc>
+    <loc>https://mtsyntho.github.io/music</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
+<!--   <url>
+    <loc>https://mtsyntho.github.io/software</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url> -->
+<!--   <url>
+    <loc>https://mtsyntho.github.io/sns</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url> -->
 </urlset>
